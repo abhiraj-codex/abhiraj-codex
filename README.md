@@ -4,7 +4,7 @@
 
 
 # 💫 About Me:
-👨‍💻 About Me<br><br>🔭 I’m currently working on  <br>- Building responsive frontend projects using HTML, CSS & JavaScript  <br>- Improving UI layouts and clean design systems  <br><br>🤝 I’m looking to collaborate on  <br>- Frontend projects  <br>- Open-source beginner-friendly repositories  <br>- Small freelance website projects  <br><br>🧠
+👨‍💻 About Me<br><br>🔭 I’m currently working on  <br>- Building responsive frontend projects using HTML, CSS & JavaScript  <br>- Improving UI layouts and clean design systems  <br><br>🤝 I’m looking to collaborate on  <br>- Frontend projects  <br>- Open-source beginner-friendly repositories  <br>- Small freelance website projects 
 
 
 
